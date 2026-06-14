@@ -1,0 +1,3 @@
+﻿  main2.cpp
+D:\Program Files (x86)\vs2013-projects\cplusplus\1120Graph\1120Graph\main2.cpp(34,1): warning C4715: “LocateVex”: 不是所有的控件路径都返回值
+  1120Graph.vcxproj -> D:\Program Files (x86)\vs2013-projects\cplusplus\1120Graph\x64\Debug\1120Graph.exe

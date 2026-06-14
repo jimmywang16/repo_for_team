@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Program Files (x86)\\vs2013-projects\\learn_1\\0719c\u002B\u002B11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{871B5C9E-009C-443B-8914-69A566868CCC}|0719c\u002B\u002B11\\0719c\u002B\u002B11.vcxproj|D:\\Program Files (x86)\\vs2013-projects\\learn_1\\0719c\u002B\u002B11\\0719c\u002B\u002B11\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{871B5C9E-009C-443B-8914-69A566868CCC}|0719c\u002B\u002B11\\0719c\u002B\u002B11.vcxproj|solutionrelative:0719c\u002B\u002B11\\test.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "test.cpp",
+              "DocumentMoniker": "D:\\Program Files (x86)\\vs2013-projects\\learn_1\\0719c\u002B\u002B11\\0719c\u002B\u002B11\\test.cpp",
+              "RelativeDocumentMoniker": "0719c\u002B\u002B11\\test.cpp",
+              "ToolTip": "D:\\Program Files (x86)\\vs2013-projects\\learn_1\\0719c\u002B\u002B11\\0719c\u002B\u002B11\\test.cpp*",
+              "RelativeToolTip": "0719c\u002B\u002B11\\test.cpp*",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAEUAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-07-19T01:52:26.779Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
